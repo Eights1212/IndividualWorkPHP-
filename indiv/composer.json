@@ -1,0 +1,12 @@
+{
+    "name": "student/indiv",
+    "description": "Online library",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Student\\Indiv\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {}
+}
