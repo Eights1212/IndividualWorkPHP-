@@ -1,4 +1,4 @@
-IndividualWorkPHP-
+IndividualWorkPHP
 
 Online Library - Онлайн-библиотека
 
